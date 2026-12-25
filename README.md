@@ -6,7 +6,9 @@ The public page for Speaking Gym, in English (`index.html`) and Chinese (`zh/ind
 - Look at it: `python3 -m http.server 8080`, then open http://localhost:8080
 - Write only what the app can do today. The app is not on the App Store, so never write that it can be downloaded.
 - The name is Speaking Gym in both languages.
-- `shots/` are real screens of the app with example talks. The waveform is a computer voice.
+- The look follows the Daily Inch and Sticky Frog pages: centred title, a line-up of devices, one feature per row, a chapter per device, questions, footer. The red, the icon and the sound bars are Speaking Gym's own.
+- `media/` are real screens of the app on iPhone, iPad and Mac, with example talks and example feedback (no AI ran). Names are `device-page-language.webp`. The waveform is a computer voice.
+- When the app changes, take the pictures again.
 
 ## Before it goes online
 
