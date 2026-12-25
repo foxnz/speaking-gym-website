@@ -79,10 +79,10 @@ const shell = (l, w, at, title, desc, main) => { const up = w.up + (at ? '../' :
 <meta property="og:url" content="${url(l)}">
 <meta property="og:image" content="${SITE}/icon-180.png">` : ''}
 <link rel="stylesheet" href="${up}style.css">
-</head>
+${l === 'en' ? `<script>try{if(localStorage.getItem('gym-lang')==='zh')location.replace('${there}'+location.hash)}catch(e){}</script>\n` : ''}</head>
 <body>
 <a class="skip" href="#main">${w.skip}</a>
-<header><nav class="wrap"><a class="brand" href="${home || '#main'}"><img src="${up}icon.svg" width="32" height="32" alt="">Speaking Gym</a>${w.nav.map(([h, n]) => `<a class="jump" href="${home + h}">${n}</a>`).join('')}<a class="lang" href="${there || './'}" lang="${w.other[1]}" hreflang="${w.other[1]}">${w.other[0]}</a></nav></header>
+<header><nav class="wrap"><a class="brand" href="${home || '#main'}"><img src="${up}icon.svg" width="32" height="32" alt="">Speaking Gym</a>${w.nav.map(([h, n]) => `<a class="jump" href="${home + h}">${n}</a>`).join('')}<a class="lang" href="${there || './'}" lang="${w.other[1]}" hreflang="${w.other[1]}" onclick="try{localStorage.setItem('gym-lang','${l === 'en' ? 'zh' : 'en'}')}catch(e){}">${w.other[0]}</a></nav></header>
 <main id="main">
 ${main}
 </main>

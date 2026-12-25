@@ -18,7 +18,7 @@ export const DOCS = {
         ['Your own server', '<p>In Settings you can fill in the address of a Speaking Gym server that you or someone you know runs. AI requests, accounts and desk mates then go through that server instead of mine, and the person who runs it is responsible for them. This is empty unless you fill it in.</p>'],
         ['Deleting your data', '<p>Delete one talk or your whole history in the app. If you are signed in, they are deleted from your account and your other devices too. Deleting the app deletes the rest on that device, but not your account.</p><p>To delete your account, open Settings, then Account, then Manage your account. It and the progress in it are deleted at once, and my backup copies are gone within 14 days. Backup files you saved yourself are yours to delete. You can also write to me to see, correct or delete what I hold about you.</p>'],
         ['Crash reports', '<p>If you chose to share analytics with app developers in your device’s settings, Apple may send me crash reports. During testing, TestFlight also sends me crash reports and the feedback you write there. They don’t contain your recordings.</p>'],
-        ['This website', `<p>It sets no cookies and has no analytics. It is hosted on GitHub Pages, and GitHub may keep its usual server logs, including your IP address. See ${out(GITHUB, 'GitHub’s privacy statement')}.</p>`],
+        ['This website', `<p>It sets no cookies and has no analytics. If you change the language, your browser remembers your choice, and it isn’t sent to anyone. The site is hosted on GitHub Pages, and GitHub may keep its usual server logs, including your IP address. See ${out(GITHUB, 'GitHub’s privacy statement')}.</p>`],
         ['Age', '<p>Google’s terms allow the Gemini API only for people aged 18 or over, so please don’t add a key if you are younger. Accounts are also only for people aged 18 or over.</p>'],
         ['Questions', `<p>${mail('Write to me')} at ${MAIL}. I’m Mingming Zhang, an independent developer in Auckland, New Zealand. If this policy changes, the new version and its date will be on this page.</p>`]]
     },
@@ -49,7 +49,7 @@ export const DOCS = {
         ['自己的服务器', '<p>你可以在“设置”里填一个 Speaking Gym 服务器的地址，由你或你认识的人运行。填了以后，AI 请求、账号和同桌都改用那台服务器，不再用我的，由运行它的人负责。你不填，就没有这一项。</p>'],
         ['删除数据', '<p>在 app 里可以删掉某一次练习，也可以清空全部记录。如果你登录了，账号里和其他设备上的也会一起删除。删掉 app，这台设备上其余的数据会一起删除，但账号还在。</p><p>要删除账号，请打开“设置”，进入“账号”，再打开“管理账号”。账号和里面的进度会马上删除，我的备份在 14 天内删掉。你自己存的备份文件，由你自己删除。你也可以写信给我，查看、更正或删除我保存的内容。</p>'],
         ['崩溃报告', '<p>如果你在设备设置里选择了与 app 开发者共享分析数据，苹果可能会把崩溃报告发给我。测试期间，TestFlight 也会把崩溃报告和你在那里写的反馈发给我。里面没有你的录音。</p>'],
-        ['这个网站', `<p>不用 cookie，也没有统计。网站放在 GitHub Pages 上，GitHub 可能会保留常规的服务器日志，包括你的 IP 地址。可以看 ${out(GITHUB, 'GitHub 隐私声明')}。</p>`],
+        ['这个网站', `<p>不用 cookie，也没有统计。你换了语言，浏览器会记住你的选择，不会发给任何人。网站放在 GitHub Pages 上，GitHub 可能会保留常规的服务器日志，包括你的 IP 地址。可以看 ${out(GITHUB, 'GitHub 隐私声明')}。</p>`],
         ['年龄', '<p>Google 的条款规定，Gemini API 只给 18 岁及以上的人用。未满 18 岁，请不要加入密钥。账号也只给 18 岁及以上的人用。</p>'],
         ['有问题', `<p>${mail('写信给我')}：${MAIL}。我是 Mingming Zhang，新西兰奥克兰的独立开发者。如果这份政策有变化，新的版本和日期会写在这一页。</p>`]]
     },
