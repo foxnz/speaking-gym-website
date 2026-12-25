@@ -1,7 +1,7 @@
 // Makes index.html (English) and zh/index.html (Chinese) from the words below: node build.mjs
 // Write only what the app can do today. The counts come from the app's own content files.
 import { writeFile, mkdir, access } from 'node:fs/promises';
-const SITE = ''; // the public address, such as https://example.com, once there is one. It turns on the canonical, language and sharing links.
+const SITE = 'https://foxnz.github.io/speaking-gym-website'; // the public address. It turns on the canonical, language and sharing links.
 const W = {
   en: {
     lang: 'en', up: '', title: 'Speaking Gym: practise speaking English out loud', desc: 'Pick a question, say your answer, change one thing and say it again. For iPhone, iPad and Mac. In private testing, not on the App Store yet.', skip: 'Skip to the page',

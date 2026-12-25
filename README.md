@@ -1,6 +1,6 @@
 # Speaking Gym website
 
-The public page for Speaking Gym, in English (`index.html`) and Chinese (`zh/index.html`). Plain files, no tracking, nothing loaded from other sites. **Not online yet.**
+The public page for Speaking Gym, in English (`index.html`) and Chinese (`zh/index.html`). Plain files, no tracking, nothing loaded from other sites. Online at https://foxnz.github.io/speaking-gym-website/ (GitHub Pages, from `main`): a push to `main` updates it in a minute or two.
 
 - Change words in `build.mjs`, then run `node build.mjs`. Don't edit the two HTML files by hand.
 - Look at it: `python3 -m http.server 8080`, then open http://localhost:8080
@@ -10,7 +10,7 @@ The public page for Speaking Gym, in English (`index.html`) and Chinese (`zh/ind
 - `media/` are real screens of the app on iPhone, iPad and Mac, with example talks and example feedback (no AI ran). Names are `device-page-language.webp`. The waveform is a computer voice.
 - When the app changes, take the pictures again.
 
-## Before it goes online
+## Before the App Store
 
-1. Choose where it lives and the address, then set `SITE` in `build.mjs`.
-2. Before the App Store: a privacy policy, a way to get in touch, and a check of the name.
+- A privacy policy page, a way to get in touch, and a check of the name.
+- If the address changes, change `SITE` in `build.mjs` and build again.
